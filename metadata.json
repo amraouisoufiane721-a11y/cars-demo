@@ -1,0 +1,6 @@
+{
+  "name": "LUXE DRIVE",
+  "description": "Private luxury and modern car rental showcase featuring a curated fleet, interactive 3D automotive atelier, and direct WhatsApp concierge booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
